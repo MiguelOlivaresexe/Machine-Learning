@@ -1,0 +1,2 @@
+# Requerimientos mínimos para el laboratorio
+# Dejar vacío para evitar dependencias externas en este ejemplo simple
